@@ -1,0 +1,2612 @@
+[
+  {
+    "numero_de_control": "MRG-001",
+    "nombre": "Riolita",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca ignea intrusiva"
+  },
+  {
+    "numero_de_control": "MRG-002",
+    "nombre": "Pizarra",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-003",
+    "nombre": "Gneis",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-004",
+    "nombre": "Pizarra",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-005",
+    "nombre": "Cuarcita",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-006",
+    "nombre": "Basalto",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Sierra del Norte, límites Edo. de Méx.",
+    "observaciones": "Roca ígnea extrusiva"
+  },
+  {
+    "numero_de_control": "MRG-007",
+    "nombre": "Dentrítica arcilla",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-08",
+    "nombre": "Partes blancas Evaporitas",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria Origen químico"
+  },
+  {
+    "numero_de_control": "MRG-09",
+    "nombre": "Granito",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": "Ocotito, Guerrero",
+    "ubicacion": null,
+    "observaciones": "Roca ignea intrusiva"
+  },
+  {
+    "numero_de_control": "MRG-10",
+    "nombre": "Andesita",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca ígnea intrusiva"
+  },
+  {
+    "numero_de_control": "MRG-11",
+    "nombre": "Obsidiana",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": "Ocotito, Guerrero",
+    "ubicacion": null,
+    "observaciones": "Roca ígnea extrusiva"
+  },
+  {
+    "numero_de_control": "MRG-12",
+    "nombre": "Pizarra",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-13",
+    "nombre": "Pizarra",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-14",
+    "nombre": "Detrítica",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-15",
+    "nombre": "Yeso",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-16",
+    "nombre": "Lutita",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-17",
+    "nombre": "Caliza",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-18",
+    "nombre": "Conglomerado",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-19",
+    "nombre": "Dentríta",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-20",
+    "nombre": "Pizarra",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-21",
+    "nombre": "Caliza",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-22",
+    "nombre": null,
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-23",
+    "nombre": "Amatista",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-24",
+    "nombre": "Olivino",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca sedimentaria"
+  },
+  {
+    "numero_de_control": "MRG-25",
+    "nombre": "Galena",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca Metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-26",
+    "nombre": "Mármol",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Roca metamórfica"
+  },
+  {
+    "numero_de_control": "MRG-27",
+    "nombre": "Cascabel 1",
+    "materia_prima": "Cobre",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Atavío. Donado el 20 de marzo de 2004. Restaurado por la CNCPC en 2009."
+  },
+  {
+    "numero_de_control": "MRG-28",
+    "nombre": "Cascabel 2",
+    "materia_prima": "Cobre",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Atavío. Donado el 20 de marzo de 2004. Restaurado por la CNCPC en 2009."
+  },
+  {
+    "numero_de_control": "MRG-29",
+    "nombre": "Rifle de cacería",
+    "materia_prima": "Cachas de madera",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Marca Remington, Calibre.30, Cañón octagonal. Donado por Ricardo Infante Padilla, en enero de 2011."
+  },
+  {
+    "numero_de_control": "MRG-30",
+    "nombre": "Mapa coreográfico",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Mapa del Edo. de Gro. Montado sobre bastidor de madera con marcO. $187\times132$ cm.. Presenta manchas de pintura y faltantes. Donado por Hernando Anzaldua Catalán, en mayo de 2010."
+  },
+  {
+    "numero_de_control": "MRG-31",
+    "nombre": "Libro de la Conquista de México",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Autor Vitoriano Agustín López. Editado: 1942 en la Cd. de Méx. Páginas: 64 $35\times23$ cm No. De registro en la biblioteca del MRG: RO1644."
+  },
+  {
+    "numero_de_control": "MRG-32",
+    "nombre": "Escultura Antropomorfa",
+    "materia_prima": "Piedra verde",
+    "cultura": "Mezcala",
+    "procedencia": "Xochistlahuaca",
+    "ubicacion": null,
+    "observaciones": "Estado de conservación: Malo. Tiene rotas las extremidades, sobresale una parte de la pierna izquierda. $18.5\times15\times4$ cm. Donada por Daisy Ma. Lorenzo Cruz, en febrero de 2010."
+  },
+  {
+    "numero_de_control": "MRG-33",
+    "nombre": "Insignia",
+    "materia_prima": "Acero",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "De forma circular de 5.3 cm de diámetro. Presenta relieve, en el lado convexo, una trompeta y dos bayonetas cruzadas."
+  },
+  {
+    "numero_de_control": "MRG-34",
+    "nombre": null,
+    "materia_prima": "Acero",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Elemento interno con punta dentada de 8 cm. de longitud, que se inserta en un cilindro de acero de 4 cm."
+  },
+  {
+    "numero_de_control": "MRG-35",
+    "nombre": "Cartel",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "\"DISCURSO pronunciado por el C. Alvaro Obregón, en el meeting celebrado en esta ciudad, el día 20 de abril de 1920\" $33.4\times21.4$ cm Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-36",
+    "nombre": "Cartel",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Discurso $46.5\times34$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-37",
+    "nombre": "Telegramas",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TELECHAMAS $34\times21.8$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-38",
+    "nombre": "Circular militar",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "\"Circular num. 1 del Cuartel General.\" $17.2\times21.8$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-39",
+    "nombre": "Cartel",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "\"PLAN DE AGUA PRIETA\" $46.5\times33.8$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-40",
+    "nombre": "Manifiesto",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Manifiesto $46.8\times33.3$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-41",
+    "nombre": "Manifiesto",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "\"MANIFIESTO que desde la Ciudad de Bravos \"Chilpancingo,\" lanza a la Nación El Candidato del Pueblo\" $59.5\times40$ cm. Donado por David Cienfuegos en 2010."
+  },
+  {
+    "numero_de_control": "MRG-42",
+    "nombre": "Cien años de Historia del Estado de Guerrero",
+    "materia_prima": "Técnica pictórica vinelita",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Muro Norte",
+    "observaciones": "Pintura Mural. Autor Luis Arenal. 1952 Anexo 12. Ficha clínica. Página 126 del Informe de los trabajos de registro, documentación e intervención realizados a los Murales, hechos en diciembre de 2009."
+  },
+  {
+    "numero_de_control": "MRG-43",
+    "nombre": "Aportaciones del estado de Guerrero a las luchas de Independencia",
+    "materia_prima": "Técnica pictórica vinelita",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Muro Sur",
+    "observaciones": "Pintura Mural. Autor Luis Arenal. 1954 Anexo 12. Ficha clínica. Página 130 del Informe de los trabajos de registro, documentación e intervención realizados a los Murales, hechos en diciembre de 2009."
+  },
+  {
+    "numero_de_control": "MRG-44",
+    "nombre": "Cuauhtemoc",
+    "materia_prima": "Técnica pictórica vinelita",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Muro Oriente",
+    "observaciones": "Pintura Mural. Autor Roberto Cueva del Río. 1954 Anexo 12. Ficha clínica. Página 141 del Informe de los trabajos de registro, documentación e intervención realizados a los Murales, hechos en diciembre de 2009."
+  },
+  {
+    "numero_de_control": "MRG-45",
+    "nombre": "La Revolución en Guerrero",
+    "materia_prima": "Técnica pictórica vinelita",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Muro Poniente",
+    "observaciones": "Pintura Mural. Autor Roberto Cueva del Río. 1955 Anexo 12. Ficha clínica. Página 139 del Informe de los trabajos de registro, documentación e intervención realizados a los Murales, hechos en diciembre de 2009."
+  },
+  {
+    "numero_de_control": "MRG-46",
+    "nombre": "Guerrero al triunfo de la Revolución",
+    "materia_prima": "Técnica pictórica vinelita",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": "Muro Poniente",
+    "observaciones": "Pintura Mural. Autor Roberto Cueva del Río. 1955 Anexo 12. Ficha clínica. Página 139 del Informe de los trabajos de registro, documentación e intervención realizados a los Murales hechos en diciembre de 2009."
+  },
+  {
+    "numero_de_control": "MRG-47",
+    "nombre": "Fe de bautismo de José María Morelos",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Facsimilar. Hecho en el año 2010. Avalúo: $800.00."
+  },
+  {
+    "numero_de_control": "MRG-48",
+    "nombre": "Fe de comunión sacramental José María Morelos",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Facsimilar. Hecho en el año 2010. Avalúo: $800.00."
+  },
+  {
+    "numero_de_control": "MRG-49",
+    "nombre": "Escudo de la Familia Morelos",
+    "materia_prima": "Aluminio montado sobre madera",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Réplica con formato volumétrico con técnica de repujado. Hecho en el año 2010. Avalúo: $2,500.00."
+  },
+  {
+    "numero_de_control": "MRG-50",
+    "nombre": "Espada atribuida al Gral. Vicente Guerrero",
+    "materia_prima": "Hierro",
+    "cultura": "Saldaña",
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Espada y funda. A resguardo del Museo Regional de Guerrero a partir del 9 de agosto de 2006 entregada al INAH por la Lic. Felicia Parra de Moctezuma. Avalúo: $5,500.00."
+  },
+  {
+    "numero_de_control": "MRG-51",
+    "nombre": "Machete garabato",
+    "materia_prima": "Hierro",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Avalúo: $2,000.00."
+  },
+  {
+    "numero_de_control": "MRG-52",
+    "nombre": "Escudo de la Junta de Chilpancingo",
+    "materia_prima": "Aluminio montado sobre madera",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Réplica con formato volumétrico con técnica de repujado. Hecho en el año 2010. Avalúo: $2,500.00."
+  },
+  {
+    "numero_de_control": "MRG-53",
+    "nombre": "Acta solemne de la Declaración de la Independencia de la América Septentrional",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Facsimilar. Ediciones Porrúa. Hecho en el año 2010. Avalúo: $800.00."
+  },
+  {
+    "numero_de_control": "MRG-54",
+    "nombre": "Abolición de la Esclavitud",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Facsimilar. Ediciones Porrúa. Hecho en el año 2010. Avalúo: $700.00."
+  },
+  {
+    "numero_de_control": "MRG-55",
+    "nombre": "Monedas",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Reproducciones de monedas a acuñadas durante la ocupación de Morelos en Guerrero. Avalúo: $800.00."
+  },
+  {
+    "numero_de_control": "MRG-56",
+    "nombre": "Sentimientos de la Nación",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Facsimilar. Archivo General de la Nación. Hecho en el año 2010. Avalúo: $1,200.00."
+  },
+  {
+    "numero_de_control": "MRG-57",
+    "nombre": "Decreto Constitucional para la Libertad de la América Mexicana",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "\"Mencionada en Apatzingan el 22 de octubre de 1814. Imprenta Nacional\". Facsimilar. Hecho en el año 2010. Avalúo: $400.00."
+  },
+  {
+    "numero_de_control": "MRG-58",
+    "nombre": "El Primer Congreso de Anáhuac",
+    "materia_prima": "Canvas",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Reproducción impresa en canvas montada sobre madera. 108X154 cm. Avalúo: $13,920.00."
+  },
+  {
+    "numero_de_control": "MRG-59",
+    "nombre": "La aprehensión",
+    "materia_prima": "Reproducción fotográfica",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "con marco de madera 40x40 cm. Avalúo: $3,300.00."
+  },
+  {
+    "numero_de_control": "MRG-60",
+    "nombre": "La degradación",
+    "materia_prima": "Reproducción fotográfica",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "con marco de madera 57x40 cm. Avalúo: $3,300.00."
+  },
+  {
+    "numero_de_control": "MRG-61",
+    "nombre": "El cautiverio",
+    "materia_prima": "Reproducción fotográfica",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "con marco de madera 55x40 cm. Avalúo: $3,300.00."
+  },
+  {
+    "numero_de_control": "MRG-62",
+    "nombre": "El fusilamiento",
+    "materia_prima": "Reproducción fotográfica",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "con marco de madera 77x115 cm. Avalúo: $3,300.00."
+  },
+  {
+    "numero_de_control": "MRG-63",
+    "nombre": "Máscara mortuoria de José María Morelos",
+    "materia_prima": "Yeso",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Reproducción. Avalúo: $4,300.00."
+  },
+  {
+    "numero_de_control": "MRG-64",
+    "nombre": "Retrato de José María Morelos",
+    "materia_prima": "Laca sobre madera con técnica rayado de Olinalá, Gro.",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Depositado para resguardo en el Museo Regional de Guerrero $218\times166$ cm."
+  },
+  {
+    "numero_de_control": "MRG-65",
+    "nombre": "1.1.a. P. Díaz en Guerrero, mayo 1910",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-66",
+    "nombre": "1.2.a. Ing. Octavio Bertrand",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AGN",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista."
+  },
+  {
+    "numero_de_control": "MRG-67",
+    "nombre": "1.3.a. Gabino Bandera y Mata",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-68",
+    "nombre": "1.4.b. Rómulo y Ambrosio Figueroa",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-69",
+    "nombre": "1.5.b. General Ambrosio Figueroa, jefe maderista",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-70",
+    "nombre": "1.6.b. Corl. Martín Vicario",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Martínez Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-71",
+    "nombre": "1.7.b. Ambrosio Figueroa y tropa revolucionaria, ca. 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-72",
+    "nombre": "1.8.b. Gral. Guillermo García Aragón, 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-73",
+    "nombre": "1.9.b. Leovigildo Álvarez, Jesús H. Salgado y otros, 1911-1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-74",
+    "nombre": "1.10.b. Corl. Rosario Santana, de Cuetzala, Gro.",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-75",
+    "nombre": "1.11.b. Carmen López, Iguala, ca. 1915",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-76",
+    "nombre": "1.12.c. Gral. Julián Blanco",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-77",
+    "nombre": "1.13. C. Juan y Edo. Mayor, ca. 1915",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-78",
+    "nombre": "1.14.c. E. Apreza Salmerón",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-79",
+    "nombre": "1.15.c. Pedro y Atilano Ramírez en Chilapa, abril 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-80",
+    "nombre": "1.16.d. Gral. Félix P. Gómez y corl. S. G. Mariscal",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-81",
+    "nombre": "1.17.d. Corl. Tomás Álvarez",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Martínez Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-82",
+    "nombre": "1.18.d. Descamisados, maderistas costeños",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-83",
+    "nombre": "1.19.e. Corl. Manuel Centurión",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Martínez Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-84",
+    "nombre": "1.20.e. Tte. corl. Pantaleón Añorve",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Martínez Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-85",
+    "nombre": "1.21.e. Caballería de Centurión y Añorve",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía de Alejandro Mtnez. Carbajal",
+    "ubicacion": "Dep. de Colec. С-10",
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-86",
+    "nombre": "1.22.f. Crispín Galeana, Juan Andrew Almazán y Rafael Mendoza",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHDN",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-87",
+    "nombre": "1.23.f. Núcleo maderista de la Montaña",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Abelardo Acevedo Mier",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-88",
+    "nombre": "1.24.f. Tropa maderista en Tlapa",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHDN",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-89",
+    "nombre": "1.25.g. Mayor Victorio Salinas y familia",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Martínez Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-90",
+    "nombre": "1.26. g. Revolucionario maderista muerto en Acapulco",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-91",
+    "nombre": "1.27.g. Cañonero Demócrata en Acapulco",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-92",
+    "nombre": "1.28.g. Corl. Emilio Gallardo y oficiales",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-93",
+    "nombre": "1.29.h. Maderistas entrando a Acapulco",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Cortesía Alejandro Mtnez. Carbajal",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-94",
+    "nombre": "1.30.h. 34451",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 1. La insurrección maderista"
+  },
+  {
+    "numero_de_control": "MRG-95",
+    "nombre": "2.1.a. Prof. Fco. Figueroa",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-96",
+    "nombre": "2.2.b. Esperando a Madero, Iguala, 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-97",
+    "nombre": "2.3.b. Almazán y otros líderes gira de Madero por Mor. y Gro._1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-98",
+    "nombre": "2.4.b. Igualtecos recibiendo a Madero",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-99",
+    "nombre": "2.5.b. Alegría por madero, junio 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-100",
+    "nombre": "2.6.c. Madero y su esposa, Iguala, 13 junio 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-101",
+    "nombre": "2.7.c. Ambrosio Figueroa y Madero, Iguala, 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-102",
+    "nombre": "2.8.c. Madero en Iguala",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AGN",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-103",
+    "nombre": "2.9.d. Congreso local maderista, dic. 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-104",
+    "nombre": "2.10.d. Nombres diputados locales maderistas, dic. 1911",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-105",
+    "nombre": "2.11.e. Lic. José Inocente Lugo",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 2. Figueroa y Lugo"
+  },
+  {
+    "numero_de_control": "MRG-106",
+    "nombre": "3.1.a. Coronela Amelia Robles, ca. 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-107",
+    "nombre": "3.2.a. Coronela Amelia Robles, ca. 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-108",
+    "nombre": "3.3.a. Gral. Julio A. Salmerón",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-109",
+    "nombre": "3.4.a. Cenobio Mendoza",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-110",
+    "nombre": "3.5.b. Coronela Carmen López",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-111",
+    "nombre": "3.6.b. Guillermo Santana Crespo",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-112",
+    "nombre": "3.7.b. Gral. zap. Pedro Saavedra, 14 mayo 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-113",
+    "nombre": "3.8.b. Gral. Encarnación Díaz y estado mayor",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-114",
+    "nombre": "3.9.b. Gral. Ignacio Maya",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Salmerón",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-115",
+    "nombre": "3.10.b. General Nabor Mendoza",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra."
+  },
+  {
+    "numero_de_control": "MRG-116",
+    "nombre": "3.11.b. General Adrián Castrejón, de Apaxtla, Gro.",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-117",
+    "nombre": "3.12.b. Fusilamiento del gral. Fidel Pineda, de Apaxtla",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-118",
+    "nombre": "3.13.c. General Crispín Galeana y acompañantes",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Salmerón",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-119",
+    "nombre": "3.14.c. Tropa revolucionaria zapatista, Ca. 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-120",
+    "nombre": "3.15.d. Prof. y gral. Otilio E. Montaño, dic. 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "AHUNAM",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-121",
+    "nombre": "3.16.e. combate entre gobiernistas y revs.",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-122",
+    "nombre": "3.17.e. Estragos de la guerra",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra."
+  },
+  {
+    "numero_de_control": "MRG-123",
+    "nombre": "3.18.f. Almazán con Huerta",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-124",
+    "nombre": "3.19.f. Jesús Morales",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-125",
+    "nombre": "3.20.g. Gral. Aureliano Blanquet",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-126",
+    "nombre": "3.21.g. Gral. Antonio G. Olea,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 3. La lucha por la tierra"
+  },
+  {
+    "numero_de_control": "MRG-127",
+    "nombre": "Zapata y Estado Mayor en Chilapa, marzo 1914",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 4. La toma de Chilpancingo"
+  },
+  {
+    "numero_de_control": "MRG-128",
+    "nombre": "4.2. Gral. Encarnación Diaz",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 4. La toma de Chilpancingo"
+  },
+  {
+    "numero_de_control": "MRG-129",
+    "nombre": "4.3. GMC-0508, Consejo de Guerra al general Luis G. Cartón",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 4. La toma de Chilpancingo"
+  },
+  {
+    "numero_de_control": "MRG-130",
+    "nombre": "5.1.a. General Jesús H. Salgado",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-131",
+    "nombre": "5.2.a. Gral. Eulalio Gutiérrez,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 3",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-132",
+    "nombre": "5.3.b. Banco Rev. de Gro.,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-133",
+    "nombre": "5.4.b. Banco Rev. Gro.,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-134",
+    "nombre": "5.5.b. Banco Rev. Gro.,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-135",
+    "nombre": "5.6.b. Banco Rev. Gro.,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-136",
+    "nombre": "5.7.c. Vales, 1915,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-137",
+    "nombre": "5.8.c. Vales, 1915,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-138",
+    "nombre": "5.9. Vales, 1915,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca INAH",
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-139",
+    "nombre": "5.10.c. Bonos carrancistas, 1915",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 5. El Zapatismo"
+  },
+  {
+    "numero_de_control": "MRG-140",
+    "nombre": "6.1.a. General Rómulo Figueroa,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-141",
+    "nombre": "6.2.a. Coronel Fco. Figueroa",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-142",
+    "nombre": "6.3.a. Leovigildo Álvarez (G. Villegas B.)",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-143",
+    "nombre": "6.4.b. Gral. Julián Blanco,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "(Los Salmerón)",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-144",
+    "nombre": "6.5.b. Silvestre G. Mariscal,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Álbum",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-145",
+    "nombre": "6.6.b. Gral. Silvestre G. Mariscal,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Álbum",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-146",
+    "nombre": "6.7.c. Gral. Silvestre Castro, alias el Ciruelo",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-147",
+    "nombre": "6.8.c. General Pablo Vargas",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "(Los Salmerón)",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-148",
+    "nombre": "6.9.c. General Lozano y Edo. Mayor,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Acapulco (Álbum)",
+    "ubicacion": null,
+    "observaciones": "TEMA 6. El Triunfo del carrancismo"
+  },
+  {
+    "numero_de_control": "MRG-149",
+    "nombre": "7.1. Jesús H. Salgado,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "(libro Jesús Guzmán)",
+    "ubicacion": null,
+    "observaciones": "TEMA 7. Muerte de Jesús H. Salgado"
+  },
+  {
+    "numero_de_control": "MRG-150",
+    "nombre": "7.2. Figueroa protesta como gobernador_6 enero 1919,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 7. Muerte de Jesús H. Salgado"
+  },
+  {
+    "numero_de_control": "MRG-151",
+    "nombre": "8.1. Obregón en Iguala, abril 19120,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 8. Álvaro Obregón en Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-152",
+    "nombre": "8.2. Obregón en Chilpo., abril 1920,",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Fototeca 1",
+    "ubicacion": null,
+    "observaciones": "TEMA 8. Álvaro Obregón en Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-153",
+    "nombre": "8.3. Obregón y Fco. Figueroa",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Profa. Georgina Bello",
+    "ubicacion": null,
+    "observaciones": "TEMA 8. Álvaro Obregón en Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-154",
+    "nombre": "Vestuario de época",
+    "materia_prima": "Textil",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Mujer hacendada"
+  },
+  {
+    "numero_de_control": "MRG-155",
+    "nombre": "Don Anselmo Bello",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Profa. Georgina Bello",
+    "ubicacion": null,
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-156",
+    "nombre": "Carta de Juan Jiménez",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Archivo Porfirio Díaz. Universidad",
+    "ubicacion": "Iberoamericana",
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-157",
+    "nombre": "Carta del 30 de agosto de 1920 p1",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Cortesía de la Profa. Georgina Villegas Bello",
+    "ubicacion": null,
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-158",
+    "nombre": "Nota de septiembre de 1901",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Georgina Villegas Bello",
+    "ubicacion": null,
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-159",
+    "nombre": "Telegrama del 26 de julio de 1921",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Georgina Villegas Bello",
+    "ubicacion": null,
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-160",
+    "nombre": "Heraldo del sur 1 001",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Archivo Porfirio Díaz. Universidad",
+    "ubicacion": "Iberoamericana",
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-161",
+    "nombre": "Julio Astudillo Gómez",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "Reprografía"
+  },
+  {
+    "numero_de_control": "MRG-162",
+    "nombre": "Panorámica de Mochitlán",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Mtro. Eduardo Jiménez",
+    "ubicacion": null,
+    "observaciones": "Reprografía"
+  },
+  {
+    "numero_de_control": "MRG-163",
+    "nombre": "Plan Político",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": "Archivo Porfirio Díaz. Universidad",
+    "ubicacion": "Iberoamericana",
+    "observaciones": "Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-164",
+    "nombre": "Río Salado. Mochitlán",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Mtro. Eduardo Jiménez",
+    "ubicacion": null,
+    "observaciones": "Reprografía"
+  },
+  {
+    "numero_de_control": "MRG-165",
+    "nombre": "Torre de Iglesia.",
+    "materia_prima": "Reprografía",
+    "cultura": null,
+    "procedencia": "Mochitlán",
+    "ubicacion": null,
+    "observaciones": "Reprografía"
+  },
+  {
+    "numero_de_control": "MRG-166",
+    "nombre": "Mapa de Zumpango",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-167",
+    "nombre": "Mapa_de_Tistla",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-168",
+    "nombre": "Mapa_de_Xalapa",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-169",
+    "nombre": "Mapa_Santiago_Zapotitlán",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-170",
+    "nombre": "1152-20 (entre 1722 y 33)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División eclesiástica novohispana"
+  },
+  {
+    "numero_de_control": "MRG-171",
+    "nombre": "1163-35 Arzobispado México prob fines SXVIII",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División eclesiástica novohispana"
+  },
+  {
+    "numero_de_control": "MRG-172",
+    "nombre": "107C-25 (1701-1792)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División político territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-173",
+    "nombre": "225-25 (1856)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División político territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-174",
+    "nombre": "227A-25 (1841, 1859, 1865)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División político territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-175",
+    "nombre": "21257-25 Dist Hdgo (1877)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División político territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-176",
+    "nombre": "224A-25 Dist Hdgo (1870)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-177",
+    "nombre": "1723 Balsas (1851)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-178",
+    "nombre": "1727-A Camino Buenavista Brea",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-179",
+    "nombre": "1797-B (1899) T Cal y itinerario viaje",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-180",
+    "nombre": "1818-A (1899) orográfico",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-181",
+    "nombre": "7255-A (1881)",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Exploraciones y Datos geográficos y Estadísticos"
+  },
+  {
+    "numero_de_control": "MRG-182",
+    "nombre": "1739 (1922) orográfico",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-183",
+    "nombre": "1785-A (1919) topo, orog, hidro, camin",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-184",
+    "nombre": "1788C-25 (1920) top, orog, hidro, camin",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-185",
+    "nombre": "1790-А (1929) caminos",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-186",
+    "nombre": "CGGROV5-5-A-25 (1935) arqueolog",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-187",
+    "nombre": "CGGROV5-13 (1954) proy policónica orog hidrog",
+    "materia_prima": "Papel",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Guerrero"
+  },
+  {
+    "numero_de_control": "MRG-188",
+    "nombre": "Tixtla y Acapizatlán",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-189",
+    "nombre": "Almolonga",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-190",
+    "nombre": "Tlacosautitlán",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-191",
+    "nombre": "Muchitlán",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Cartografía Indígena"
+  },
+  {
+    "numero_de_control": "MRG-192",
+    "nombre": "1701-A-25 (c.a 1849)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División Político Territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-193",
+    "nombre": "1701-8-25 (1854)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: División Político Territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-194",
+    "nombre": "Mapa García Cubas",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. División Político Territorial S XIX"
+  },
+  {
+    "numero_de_control": "MRG-195",
+    "nombre": "13568-25 (1921) terr nac",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Guerrero. Terrenos Nacionales"
+  },
+  {
+    "numero_de_control": "MRG-196",
+    "nombre": "13568-A-25 (1921) terr nac",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Exploraciones y Datos geog y estad"
+  },
+  {
+    "numero_de_control": "MRG-197",
+    "nombre": "1797-A-3",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Exploraciones y Datos geog y estad"
+  },
+  {
+    "numero_de_control": "MRG-198",
+    "nombre": "1797-A-13",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Exploraciones y Datos geog y estad"
+  },
+  {
+    "numero_de_control": "MRG-199",
+    "nombre": "1797-A-14",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Exploraciones y Datos geog y estad"
+  },
+  {
+    "numero_de_control": "MRG-200",
+    "nombre": "1797-A-22",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Exploraciones y Datos geog y estad"
+  },
+  {
+    "numero_de_control": "MRG-201",
+    "nombre": "1765-A",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Terrenos Baldíos y Deslindes"
+  },
+  {
+    "numero_de_control": "MRG-202",
+    "nombre": "1767-A",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Terrenos Baldíos y Deslindes"
+  },
+  {
+    "numero_de_control": "MRG-203",
+    "nombre": "1755 (1890) Dist. Mina",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Terrenos Baldíos y Deslindes"
+  },
+  {
+    "numero_de_control": "MRG-204",
+    "nombre": "1770-A-004 (1890) Dist. Aldama Baldíos",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Terrenos Baldíos y Deslindes"
+  },
+  {
+    "numero_de_control": "MRG-205",
+    "nombre": "1794-A (1890) Dist. Hgo. Baldíos",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Terrenos Baldíos y Deslindes"
+  },
+  {
+    "numero_de_control": "MRG-206",
+    "nombre": "7314 Tierras (1920) después Revolución",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Tenencia Tierra"
+  },
+  {
+    "numero_de_control": "MRG-207",
+    "nombre": "690-25 Ayutla (Prob.1854)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Planos Urbanos"
+  },
+  {
+    "numero_de_control": "MRG-208",
+    "nombre": "691-25 (Prob 2da.mitad S. XIX)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Planos Urbanos"
+  },
+  {
+    "numero_de_control": "MRG-209",
+    "nombre": "745-25 Chilpo (1870)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Planos Urbanos"
+  },
+  {
+    "numero_de_control": "MRG-210",
+    "nombre": "864",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Planos Urbanos"
+  },
+  {
+    "numero_de_control": "MRG-211",
+    "nombre": "11022 (1924) Iguala",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Planos Urbanos"
+  },
+  {
+    "numero_de_control": "MRG-212",
+    "nombre": "558 A-25 (Sin fecha Prob. f. S XVIII o prin. S XIX)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Puertos. Acapulco"
+  },
+  {
+    "numero_de_control": "MRG-213",
+    "nombre": "561-25 (1826) Acapulco.",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Puertos. Acapulco."
+  },
+  {
+    "numero_de_control": "MRG-214",
+    "nombre": "2411-25 Zihuatanejo",
+    "materia_prima": "1847",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Puertos. Zihuatanejo."
+  },
+  {
+    "numero_de_control": "MRG-215",
+    "nombre": "2412-25 Zihuatanejo",
+    "materia_prima": "1826",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Puertos. Zihuatanejo."
+  },
+  {
+    "numero_de_control": "MRG-216",
+    "nombre": "10904-A Cuadrilla de San Miguel",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Ejidos."
+  },
+  {
+    "numero_de_control": "MRG-217",
+    "nombre": "10917 Ejido del Pueblo de San Marcos",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Ejidos"
+  },
+  {
+    "numero_de_control": "MRG-218",
+    "nombre": "11563 cuadrilla de Mextititlán",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Ejidos"
+  },
+  {
+    "numero_de_control": "MRG-219",
+    "nombre": "2898-25 Mineral Pregones 1889",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Minas Segunda Mitad S. XIX"
+  },
+  {
+    "numero_de_control": "MRG-220",
+    "nombre": "1801-A-Mina Pregones Distrito Taxco (1873)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Minas Segunda Mitad S. XIX"
+  },
+  {
+    "numero_de_control": "MRG-221",
+    "nombre": "1771 Bis-A Atenango",
+    "materia_prima": "1898",
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Minas Segunda Mitad S. XIX"
+  },
+  {
+    "numero_de_control": "MRG-222",
+    "nombre": "1754 Minas Caridad distrito Taxco 1883",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Minas Segunda Mitad S. XIX"
+  },
+  {
+    "numero_de_control": "MRG-223",
+    "nombre": "1243-25 (Sin fecha)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Minas Segunda Mitad S. XIX"
+  },
+  {
+    "numero_de_control": "MRG-224",
+    "nombre": "1055-25 S XVIII",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Etnohistoria"
+  },
+  {
+    "numero_de_control": "MRG-225",
+    "nombre": "1307",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA. Primer Congreso de Anáhuac"
+  },
+  {
+    "numero_de_control": "MRG-226",
+    "nombre": "Serranía de Zeutla (1797)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Caminos México-Acapulco"
+  },
+  {
+    "numero_de_control": "MRG-227",
+    "nombre": "2896-25 (1902)",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Comercio"
+  },
+  {
+    "numero_de_control": "MRG-228",
+    "nombre": "Ing. Paucic",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Entre Escalas y Coordinadas"
+  },
+  {
+    "numero_de_control": "MRG-229",
+    "nombre": "Tambor",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurgencia Suriana"
+  },
+  {
+    "numero_de_control": "MRG-230",
+    "nombre": "Tambor",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurgencia Suriana"
+  },
+  {
+    "numero_de_control": "MRG-231",
+    "nombre": "Machete",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Rebelión"
+  },
+  {
+    "numero_de_control": "MRG-232",
+    "nombre": "Documento de Don José Ortíz de la Peña a Don Francisco Benegas. México 1810",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurrección en el Sur. Reproducción"
+  },
+  {
+    "numero_de_control": "MRG-233",
+    "nombre": "Regimiento Provisional de Infantería de la Cosa del Sur",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Milicias"
+  },
+  {
+    "numero_de_control": "MRG-234",
+    "nombre": "Padrón",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Milicias"
+  },
+  {
+    "numero_de_control": "MRG-235",
+    "nombre": "Plan de la Independencia de México, Proclamada y Jurada en el Pueblo de Iguala en los días 1 y 2 de marzo de 1821 por el Serenísimo Sr. D. Agustín de Iturbide.",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurgencia Trigarante"
+  },
+  {
+    "numero_de_control": "MRG-236",
+    "nombre": "Del Sr. Guerrero al Sr, Iturbide. Campo del Gallo, marzo 9 de 1821",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurgencia Trigarante"
+  },
+  {
+    "numero_de_control": "MRG-237",
+    "nombre": "TEMA: Provincia Tecpan",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Provincia Tecpan"
+  },
+  {
+    "numero_de_control": "MRG-239",
+    "nombre": "Plumas de Ave",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "TEMA: Insurgencia Suriana"
+  },
+  {
+    "numero_de_control": "MRG-240",
+    "nombre": "Plano de Guerrero",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "EXPO: Niven. Explorador y Aventurero. 40 x 60 cm"
+  },
+  {
+    "numero_de_control": "MRG-241",
+    "nombre": "Aspecto del que fue Palacio de Gobierno, en proceso de reconstrucción.",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "EXPO: Niven. Explorador y Aventurero. 40 x 60 cm Reproducción Fotográfica."
+  },
+  {
+    "numero_de_control": "MRG-242",
+    "nombre": "Reprografía de Proyecto de Palacio de Gobierno.",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": "2 de mayo de 1902"
+  },
+  {
+    "numero_de_control": "MRG-243",
+    "nombre": "Maqueta “Guerrero, Siete regiones",
+    "materia_prima": null,
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de introducción",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-244",
+    "nombre": "Diorama de los grupos sociales",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-245",
+    "nombre": "Replica de la cuchara de albañil",
+    "materia_prima": "Metal y madera",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de introducción",
+    "observaciones": "Original en la fundación..."
+  },
+  {
+    "numero_de_control": "MRG-246",
+    "nombre": "Maqueta de la Hacienda El Naranjo",
+    "materia_prima": "Madera, cartón, papel, etc.",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-247",
+    "nombre": "Escudo del estado de Guerrero",
+    "materia_prima": "Mosaico",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de introducción",
+    "observaciones": "Fue elaborado por Salvador Martínez G."
+  },
+  {
+    "numero_de_control": "MRG-248",
+    "nombre": "Jose Maria Morelos y Pavón",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de introducción",
+    "observaciones": "Fue elaborado por Salvador Soto."
+  },
+  {
+    "numero_de_control": "MRG-249",
+    "nombre": "La mujer Mixteca, La Cuitlateca, La Mujer Nahua y La phuréphecha.",
+    "materia_prima": "***",
+    "cultura": "Sala de Etnohistoria",
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-250",
+    "nombre": "Huipil",
+    "materia_prima": "Tejido en telar de cintua, algodón brocado",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Etnohistoria",
+    "observaciones": "Reproduccion"
+  },
+  {
+    "numero_de_control": "MRG-251",
+    "nombre": "Cesta con algodón",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-252",
+    "nombre": "Jicara Maqueada Amarilla con una raya negra entregada como tributo por Tlappan",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Etnohistoria",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-253",
+    "nombre": "Jicara de Maque color café con una raya negra",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": "Medidas: 10 x 8.5 cm."
+  },
+  {
+    "numero_de_control": "MRG-254",
+    "nombre": "Concha colorada del pacifico",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-255",
+    "nombre": "Pella de copal sin refinar envuelta en palma",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Ethnohistoria",
+    "observaciones": "12x20cm."
+  },
+  {
+    "numero_de_control": "MRG-256",
+    "nombre": "Fuste o silla de carga para mula",
+    "materia_prima": "Burro de madera",
+    "cultura": "Cuachtli",
+    "procedencia": null,
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-257",
+    "nombre": "Tecomates maqueado de amarillo con base para beber",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": "MEDIDAS: 10 x 12 cm"
+  },
+  {
+    "numero_de_control": "MRG-258",
+    "nombre": "Cantaritos para miel",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": "MEDIDAS: 13 x 20 cm"
+  },
+  {
+    "numero_de_control": "MRG-259",
+    "nombre": "Morral de Ixtle y petaca de palma",
+    "materia_prima": "Ixtle y palma",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": "MEDIDAS: Morral 27x25 cm - Petaca 32 x 20 x 20 cm."
+  },
+  {
+    "numero_de_control": "MRG-260",
+    "nombre": "Recreación de una hacienda del siglo XVIII",
+    "materia_prima": "Madera, cartón, papel, etc",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala Etnohistoria",
+    "observaciones": "Elaborado por Salvador Soto."
+  },
+  {
+    "numero_de_control": "MRG-261",
+    "nombre": "Diorama astilleros",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-262",
+    "nombre": "La conquista de Sirandaro y Guayameo",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-263",
+    "nombre": "Casiques indigenas",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-264",
+    "nombre": "Diorama Oro de Placer",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": "Se denomina oro de placer a la técnica practicada por los pueblos indígenas para obtener oro de las arenas de los ríos."
+  },
+  {
+    "numero_de_control": "MRG-265",
+    "nombre": "Recreación de un habito Agustino",
+    "materia_prima": "Lino puro y piel",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-266",
+    "nombre": "Replica de los 4 evangelistas",
+    "materia_prima": "Madera",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-A)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-267",
+    "nombre": "Mantón de Manila",
+    "materia_prima": "Seda bordada con hilos de seda",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-268",
+    "nombre": "Petate chico sin color",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-269",
+    "nombre": "Jicaras Maqueadas decoradas de manufactura actual",
+    "materia_prima": null,
+    "cultura": null,
+    "procedencia": null,
+    "ubicacion": null,
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-270",
+    "nombre": "Rollo de mecate de Ixtle",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 13x11 cm."
+  },
+  {
+    "numero_de_control": "MRG-271",
+    "nombre": "Cuetes sin polvora",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 13x95 cm."
+  },
+  {
+    "numero_de_control": "MRG-272",
+    "nombre": "Canastón de mimbre",
+    "materia_prima": "Mimbre",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 40 de diametro por 8 cm."
+  },
+  {
+    "numero_de_control": "MRG-273",
+    "nombre": "Olla de barro",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 20 x 20 x 19 cm"
+  },
+  {
+    "numero_de_control": "MRG-274",
+    "nombre": "Tinaja de barro con dos asas",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 10 x 8.5 cm"
+  },
+  {
+    "numero_de_control": "MRG-275",
+    "nombre": "Cazuelas de barro chicas",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 17.5 x 5 cm"
+  },
+  {
+    "numero_de_control": "MRG-276",
+    "nombre": "Cazuela de barro grande",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 37 x 14 cm"
+  },
+  {
+    "numero_de_control": "MRG-277",
+    "nombre": "Portavelas",
+    "materia_prima": "***",
+    "cultura": "**",
+    "procedencia": "***",
+    "ubicacion": "Sala de dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 10 x 7 x 10 cm"
+  },
+  {
+    "numero_de_control": "MRG-278",
+    "nombre": "Incensario de barro",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 15 x 15 cm"
+  },
+  {
+    "numero_de_control": "MRG-279",
+    "nombre": "Paliacates",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-280",
+    "nombre": "Molcajete de barro con temolchi (piedra)",
+    "materia_prima": "Barro y piedra",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 52 x 17 cm."
+  },
+  {
+    "numero_de_control": "MRG-281",
+    "nombre": "Tortillero de palma y mecate",
+    "materia_prima": "Palma y mecate",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-282",
+    "nombre": "Guaje de tecomate",
+    "materia_prima": "Tecomate",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 52 x 17 cm."
+  },
+  {
+    "numero_de_control": "MRG-283",
+    "nombre": "Morral de ixtle sin pintar",
+    "materia_prima": "Ixtle",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 37 x 30 cm"
+  },
+  {
+    "numero_de_control": "MRG-284",
+    "nombre": "Bule de tecomate",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 16 x 31 cm"
+  },
+  {
+    "numero_de_control": "MRG-285",
+    "nombre": "Comal de barro",
+    "materia_prima": "Barro",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": "MEDIDAS: 34 cm de Diametro"
+  },
+  {
+    "numero_de_control": "MRG-286",
+    "nombre": "Petacas de mimbre",
+    "materia_prima": "Mimbre",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-287",
+    "nombre": "La Nao de Filipinas",
+    "materia_prima": "Madera",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español 4-B",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-288",
+    "nombre": "Lámpara de minero",
+    "materia_prima": "Laminado y remachado",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "***",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-289",
+    "nombre": "Lámpara de minero",
+    "materia_prima": "Laminado y remachado",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-290",
+    "nombre": "Báscula de precisión",
+    "materia_prima": "Hierro fundido, laminado y atornillado",
+    "cultura": "***",
+    "procedencia": null,
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  },
+  {
+    "numero_de_control": "MRG-291",
+    "nombre": "Mineral de plata",
+    "materia_prima": "***",
+    "cultura": "***",
+    "procedencia": "***",
+    "ubicacion": "Sala de Dominio Español (4-B)",
+    "observaciones": null
+  }
+]
